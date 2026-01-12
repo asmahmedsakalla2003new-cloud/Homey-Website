@@ -106,7 +106,7 @@ Homey/
   [https://github.com/asmahmedsakalla2003new-cloud/Homey-Website.git](https://github.com/asmahmedsakalla2003new-cloud/Homey-Website.git)
 
 * **Project Preview / Live View:**
-  [https://USERNAME.github.io/REPOSITORY-NAME](https://USERNAME.github.io/REPOSITORY-NAME)
+  [ https://asmahmedsakalla2003new-cloud.github.io/Homey-Website/]( https://asmahmedsakalla2003new-cloud.github.io/Homey-Website/)
   *(Static HTML project – desktop view only)*
 
 © 2022 – Homey Store
