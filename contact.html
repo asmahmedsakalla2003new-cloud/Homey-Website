@@ -1,0 +1,350 @@
+<!--Asmaa Ahmed Saqallah and Dima Waseem Higazi-->
+<!--شعبة 2 -->
+<!-- مشروع المعمل م.محمد شويخ -->
+<!DOCTYPE html>
+<html>
+    <head>
+   <title>Contact</title>
+    </head>
+    <style>
+        body{
+       background-color: rgb(224, 224, 224);
+       margin-top:0px;
+       font-family:sans-serif;
+
+        }
+        form{
+            width:990px;
+            height:auto;
+            background-color: rgb(255, 255, 255);
+            margin:auto;
+        }
+        div{
+            width:990px;  
+            background-color: rgb(255, 255, 255);
+            height:auto;
+          
+        }
+        .logo{
+            
+            width:990px;
+            background:url("img2/INTERIOR\ CLASSIC\,\ Komron\ Khasanov.jpeg");
+            background-size:990px 550px;
+            background-repeat: no-repeat;
+            height:350px;
+            font-family:poppins ;
+            font-size: 25px;
+            
+            
+        }
+          .img{
+            justify-content: flex-end;
+            width:210px;
+            height:120px;
+            margin-top:250px ;
+            margin-left:-45px;
+           
+        }
+       div pre{
+         font-family:poppins ;
+            font-size: 28px;
+            margin-top:-80px ;
+            margin-left:105px;
+            font-weight:300;
+            color:rgb(253, 244, 244);
+       }
+       ul{
+        list-style-type: none;
+       }
+       li{
+
+        float:left;
+         } 
+         nav{
+            float:right;
+            
+         }
+        
+         li a{
+            position:relative;
+            display:block;
+            color:rgba(255, 244, 244, 0.699);
+            margin-right:23px;/*المسافة بينهم*/
+            bottom:60px;/*ارتفاعه من الاسفل*/
+            font-size:16px;/*حجم الخط*/
+            text-decoration:none;/*ما بدي يكون فيه خط */
+            font-weight:500;
+            font-family:POPPINS;
+         }
+        .aa{
+            position:relative;
+            display:block;
+            color:rgb(255, 255, 255);
+             border-bottom:2px solid white ;
+             padding-right:3px;
+             padding-bottom:1px;
+         }
+       
+         a::before{
+            position:absolute;
+            width:0%; /*لما يظهر بيكون نسبته % 0*/
+            bottom:-2px;/*بعد الخط عن الكلمة*/
+            background-color: white;/*اللون*/
+            height:2px;/*سمك الخط */
+            content:'';
+         }
+         a:hover::before{
+            width:100%;
+         }
+         a:hover{
+            color:white;
+         }
+         .m{
+          
+          width:250px; 
+          font-size: 22px;
+        font-family:poppins;
+        font-weight: 500;
+        /*text-align: center;/*سنتر جواة الديف*/
+        /*لو بدي اعملها بنص الصفحة بحط تاغ سنتر*/
+        /*<Center><p>ghghghgh</p></Center>*/
+       
+        padding-top:15px;
+        margin-bottom:16px;
+        text-align:center;
+        direction:ltr;
+        background-color: rgb(255, 255, 255);
+       }
+       .m2{
+       
+          font-size: 12px;
+        font-family:poppins;
+color:rgb(145, 145, 145);
+       }
+       .o{
+        background-color: rgb(255, 255, 255);
+        width:350px;
+        margin-left: 110px;
+        margin-top: 50px;
+        
+       }
+       .k{
+        font-size: 18px;
+        border-bottom: 0.5px solid rgb(180, 180, 180);
+        border-top: 0px;
+        border-left: 0px;
+        border-right: 0px;
+        padding: 8px 8px 6px 12px;
+        width:300px;
+        margin-bottom: 25px;
+       
+        background-color: rgb(255, 255, 255);
+       font-family: poppins;
+       }
+       .k:focus{
+        font-size: 18px;
+       
+        outline:none;
+        width:300px;
+        margin-bottom: 10px;
+       border-radius: 8px;
+        background-color: rgb(255, 255, 255);
+        box-shadow:0 0 12px rgb(70, 195, 253);
+        border: 2px solid rgb(106, 208, 255) ;
+       }
+       .k2{
+        font-size: 16px;
+      
+        color:rgb(112, 112, 112);
+       padding-left:12px;
+      
+       font-family: poppins;
+       display: block;
+           }
+          textarea{
+            border-bottom: 0.5px solid rgb(180, 180, 180);
+        border-top: 0px;
+        border-left: 0px;
+        border-right: 0px;
+        padding: 8px 8px 6px 12px;
+        background-color: rgb(255, 255, 255);
+        margin-bottom: 10px;
+        display: block;
+          }
+          textarea:focus{
+           
+             box-shadow:0 0 12px rgb(106, 208, 255);
+             border-radius: 8px;
+            border: 2px solid rgb(106, 208, 255) ;
+            outline:none; 
+        
+           
+          }
+          .f{
+            margin-left: 130px;
+            width: 90px;
+            height: 28px;
+            background-color: red;
+            border:0px;
+            color:white;
+            font-family: sans-serif;
+            margin-bottom: 50px;
+          }
+          p{
+            display:block;
+            margin-bottom: 20px;
+            font-size:25px;
+            color:rgb(4, 173, 137)
+          }
+         .j{
+            font-size:16px;
+            color:rgb(53, 53, 53);
+            font-family: poppins;
+         }
+        
+        .o1{
+            background-color: rgb(255, 255, 255);
+        width:250px;
+        margin-left: 90px;
+        margin-top:-150px;
+         
+        }
+        .p{
+           
+           color:black;
+           width:500px; 
+           font-size:12px;
+          margin-top:10px;
+           margin-bottom:10px;
+           text-align:center;
+           direction: ltr;
+           margin-top:-10px;            font-family:poppins;
+           white-space:normal;
+           margin-left:0%;
+        }
+       .y{
+        margin-top: 20px;
+          border: 0.5px solid rgba(160, 160, 160, 0.527);
+          margin-left: 50px;
+          width:900px;
+          white-space: normal;
+          padding: 10px;
+         
+        }
+      
+       .t{
+        color:rgba(92, 92, 92, 0.664);
+        display: inline;
+         font-size: 14px;
+          font-family: poppins;
+          font-weight: 600;
+       }
+       .t:hover{
+        color:rgb(7, 164, 236);
+        display: inline;
+         font-size: 14px;
+          font-family: poppins;
+          font-weight: 600;
+       }
+       .m2{
+            
+            width:380px; 
+            height:20px;
+            font-size:11px;
+          font-family:poppins;
+          font-weight:500;
+          padding-top:15px;
+          margin-bottom:16px;
+          text-align:center;
+          color:rgb(78, 78, 78);
+          letter-spacing: 0.25px;
+       }
+    </style>
+    <body>
+   <form>
+
+    <div>
+      <div class="logo"> <img class="img" src="img2/ll.png" alt="logo"><pre>HOMEY</pre></div>
+       <nav>
+      <ul class="nav-area">
+        
+        <li>
+         <a href="home.html">Home</a></li>
+        <li><a href="about.html" >About</a></li>
+         <li><a href="contact.html"class="aa">Contact</a></li>
+         
+      </ul>
+   
+    </nav>
+</div>
+<center><div class="m" >Contact Page</div></center>
+<center><div class="m2" >This is <b>Simple Contact Form</b> to send email to our store index.</div></center>
+<table>
+    <tr>
+        <td>
+            <div class="o">
+<input type="text" placeholder="Name" class="k" required><br>
+
+
+<input type="email" placeholder="Email" class="k"required >
+<label class="k2">Message</label>
+<textarea rows="5" cols="25"></textarea>
+<input type="submit" value="Send" class="f">
+</div></td>
+<td>
+    <div class="o1">
+        <p>Our Address</p>
+    <p class="j">Nuseirat st, Gaza, Palestine</p>
+    <p class="j">+972 528 555 456</p>
+    <p class="j">homeyshop123@gmail.com</p></div>
+
+</td>
+    </tr>
+</table>
+
+    <center><div class="m" >FAQs</div></center>
+
+    <center><div><pre class="p">There are many questions for you, dear visitor, that may help us solve the problems you encounter in our store, as well as improve our products and services. It is best to answer these questions. </pre></div></center>
+    
+    <div class="y"><label class="t"> 1.Prefer the presence of a decorator inside the furniture showrooms to help you determine the right furniture for you ?
+    </label><input type="checkbox" style="float: right;
+    width: 20px;
+    height: 18px;
+   outline:3px solid rgba(114, 114, 114, 0.63);
+   outline-offset:-3px;" >
+   
+    </div>
+    <div class="y"><label class="t"> 2.Do you think our product prices are suitable for you?
+
+    </label><input type="checkbox" style="float: right;
+    width: 20px;
+    height: 18px;
+   outline:3px solid rgba(114, 114, 114, 0.63);
+   outline-offset:-3px;" >
+
+</div>
+<div class="y"><label class="t"> 3.As for the delivery service, do you arrive on time?
+
+    </label><input type="checkbox" style="float: right;
+    width: 20px;
+    height: 18px;
+   outline:3px solid rgb(114, 114, 114,0.63);
+   outline-offset:-3px;" >
+
+</div>
+<div class="y"><label class="t"> 4.Payment via credit card and bank is appropriate?
+
+</label><input type="checkbox" style="float: right;
+width: 20px;
+height: 18px;
+outline:3px solid rgb(114, 114, 114,0.63);
+outline-offset:-3px;" >
+
+</div>
+
+
+
+<center><div class="m2">Copyright©2022 Homey Store</div></center>
+   </form>
+    </body>
+</html>
